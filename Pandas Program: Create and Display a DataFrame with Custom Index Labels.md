@@ -17,6 +17,7 @@ To create and display a **DataFrame** using the **Pandas** library in Python fro
 ---
 
 ## 💻 Program
+```
 import pandas as pd
 import numpy as np
 
@@ -32,12 +33,14 @@ labels = ['a', 'b', 'c', 'd']
 df = pd.DataFrame(exam_data, index=labels)
 
 print(df)
+```
 ## Output
+```
       name  score  attempts qualify
 a     Anna   12.5         1     yes
 b    James    9.0         3      no
 c    Peter   16.5         2     yes
 d    Linda    NaN         1      no
-
+```
 ## Result
 Thus, the Python program to create and display a Pandas DataFrame with custom index labels was successfully executed.
