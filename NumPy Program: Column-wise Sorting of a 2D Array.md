@@ -12,6 +12,7 @@ To write a **NumPy** program that sorts the elements in each column of a given 2
 5. **Display Output**: Print the original array and the column-wise sorted array.
 
 ## 🧾 Program
+```
 import numpy as np
 
 a = np.array([[9, 3, 7],
@@ -25,7 +26,9 @@ print(a)
 
 print("Column-wise Sorted Array:")
 print(b)
+```
 ## Output
+```
 Original Array:
 [[9 3 7]
  [4 8 2]
@@ -35,6 +38,6 @@ Column-wise Sorted Array:
 [[4 1 2]
  [6 3 5]
  [9 8 7]]
-
+```
 ## Result
 Thus, the Python program to sort the elements of each column in ascending order using NumPy was successfully executed.
